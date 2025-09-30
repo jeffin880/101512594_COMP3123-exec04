@@ -10,3 +10,12 @@ pnpm-debug.log*
 # OS / editor
 .DS_Store
 *.swp
+
+# Ignore node modules
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore Windows reserved name junk
+NUL

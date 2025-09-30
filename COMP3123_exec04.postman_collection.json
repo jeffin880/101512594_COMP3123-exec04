@@ -1,0 +1,71 @@
+{
+  "info": {
+    "name": "COMP3123 exec04",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /hello",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/hello"
+      }
+    },
+    {
+      "name": "GET /user (with params)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/user?firstname=Jeffin&lastname=Yohannan",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "user"
+          ],
+          "query": [
+            {
+              "key": "firstname",
+              "value": "Jeffin"
+            },
+            {
+              "key": "lastname",
+              "value": "Yohannan"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /user (defaults)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/user"
+      }
+    },
+    {
+      "name": "POST /user/:firstname/:lastname",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:3000/user/Jeffin/Yohannan"
+      }
+    },
+    {
+      "name": "POST /users",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "[\n  {\n    \"firstname\": \"Jeffin\",\n    \"lastname\": \"Yohannan\"\n  },\n  {\n    \"firstname\": \"Jeffin\",\n    \"lastname\": \"Yohannan\"\n  },\n  {\n    \"firstname\": \"Jeffin\",\n    \"lastname\": \"Yohannan\"\n  }\n]"
+        },
+        "url": "http://localhost:3000/users"
+      }
+    }
+  ]
+}
